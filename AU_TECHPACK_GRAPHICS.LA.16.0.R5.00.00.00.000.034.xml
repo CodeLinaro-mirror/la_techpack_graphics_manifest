@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <remote fetch="https://git.codelinaro.org/clo/la" name="clo-la"/>
+    <default remote="clo-la" revision="dummy_revision" sync-c="true" sync-tags="false"/>
+    <project remote="clo-la" name="platform/vendor/qcom/opensource/graphics-devicetree" path="vendor/qcom/opensource/graphics-devicetree" revision="a9ee2ba1251972897e48bdf82e0f8cfc495cef3b" upstream="refs/heads/gfx-devicetree-oss.lnx.16.0.r2-rel"/>
+    <project remote="clo-la" name="platform/vendor/qcom/opensource/graphics-kernel" path="vendor/qcom/opensource/graphics-kernel" revision="45f703cd50027063fff80860b3cf64186a952238" upstream="refs/heads/gfx-kernel.lnx.16.0.r5-rel"/>
+</manifest>
